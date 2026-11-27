@@ -30,7 +30,7 @@ GOOD_ITEM = {
 }
 
 
-# ---------- round trip ----------
+# round trip
 
 
 def test_round_trip(tmp_path):
@@ -81,7 +81,7 @@ def test_empty_catalog(tmp_path):
     assert len(loaded) == 0
 
 
-# ---------- повреждённый файл и неизвестная версия ----------
+# повреждённый файл и неизвестная версия
 
 
 def test_corrupted_json(tmp_path):
@@ -133,7 +133,7 @@ def test_duplicate_id_in_file(tmp_path):
         load_catalog(Catalog(), path)
 
 
-# ---------- нет частичного изменения после ошибки ----------
+# нет частичного изменения после ошибки
 
 
 def test_no_partial_change_after_bad_item(tmp_path):
