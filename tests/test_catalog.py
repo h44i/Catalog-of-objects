@@ -11,7 +11,7 @@ def make_part(part_id="p1", name="Топливный насос", category="дв
     return Part(part_id, name, category, year, manufacturer, resource_hours)
 
 
-# ---------- добавление, получение, удаление ----------
+# добавление, получение, удаление
 
 
 def test_add_and_get():
@@ -49,7 +49,7 @@ def test_get_missing():
         catalog.get("нет-такой")
 
 
-# ---------- дубликат и неверные объекты ----------
+# дубликат и неверные объекты
 
 
 def test_duplicate_id():
@@ -84,7 +84,7 @@ def test_invalid_part_never_reaches_catalog():
     assert len(catalog) == 0
 
 
-# ---------- поиск ----------
+# поиск
 
 
 def test_find_by_category():
@@ -123,7 +123,7 @@ def test_search_returns_copy():
     assert len(catalog.find_by_category("двигатель")) == 1
 
 
-# ---------- порядок итерации ----------
+# порядок
 
 
 def test_iteration_order_is_insertion_order():
